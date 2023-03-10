@@ -10,8 +10,8 @@
 #Kodlama.io sitesinde şart blokları kullanıldığını düşündüğünüz kısımları örneklendiriniz ve Python dilinde bu örnekleri koda dökünüz.
 Kodlama.io sitesinde giriş yap, kayıt ol butonları birer şart komutudur.
 
-ad = {'Handan':'Al'}
-def kayit(gelen_ad,gelen_soyad):
+        ad = {'Handan':'Al'}
+        def kayit(gelen_ad,gelen_soyad):
 	ad[gelen_ad] = gelen_soyad
 	print((""""Adınız {} Soyadınız {} olarak kayıt oldunuz.
 
