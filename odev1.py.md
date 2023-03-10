@@ -12,7 +12,7 @@ Kodlama.io sitesinde giriş yap, kayıt ol butonları birer şart komutudur.
 
         ad = {'Handan':'Al'}
         def kayit(gelen_ad,gelen_soyad):
-	ad[gelen_ad] = gelen_soyad
+	
 	print((""""Adınız {} Soyadınız {} olarak kayıt oldunuz.
 
 		""").format(gelen_ad,gelen_soyad))
